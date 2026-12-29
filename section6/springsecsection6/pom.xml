@@ -9,7 +9,7 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.eazybytes</groupId>
-	<artifactId>springsecsection5</artifactId>
+	<artifactId>springsecsection6</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name/>
 	<description/>
